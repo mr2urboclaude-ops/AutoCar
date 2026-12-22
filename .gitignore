@@ -1,0 +1,8 @@
+# Vendor downloads stay on disk here but are not tracked (278 MB, unmodified, re-downloadable from GitHub)
+vendor/
+# Build output (builds happen on the robot)
+build/
+install/
+log/
+__pycache__/
+*.pyc

@@ -1,0 +1,485 @@
+### start_app_node journal (this boot, tail)
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3580 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3581 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3591 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3604 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3605 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3606 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3607 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3608 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3631 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3784 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3823 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3825 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3826 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3828 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3830 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3837 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3901 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3904 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3905 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3907 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3908 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3910 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3921 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3926 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3928 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3929 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3932 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3933 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3934 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3938 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3939 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3940 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3941 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3942 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3944 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3945 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3947 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3948 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3949 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3950 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3952 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3956 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3973 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3975 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3977 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3979 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3980 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3994 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3995 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3996 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3997 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3998 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4020 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4021 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4023 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4024 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4025 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4026 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4027 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4028 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4029 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4030 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4043 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4046 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4048 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4049 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4051 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4052 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4053 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4054 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4055 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4056 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4057 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4059 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4060 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4106 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4107 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4110 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4112 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4113 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4114 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4115 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4116 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4117 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4118 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4154 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4158 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4159 (yolo_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4160 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4161 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4162 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4163 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4166 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4192 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4193 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4194 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4198 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Deactivated successfully.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: Stopped start node.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Consumed 11min 22.180s CPU time.
+### Failed|Killing process
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2270 (startup_check) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2273 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2275 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2277 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2280 (robot_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2283 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2287 (odom_publisher) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2289 (ekf_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2292 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2295 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2299 (static_transfor) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2327 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2330 (scan_to_scan_fi) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2333 (ros2) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2338 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2343 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2415 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2455 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2463 (yolo_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2479 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2486 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2489 (init_pose) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2702 (sh) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2703 (ros2) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3347 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3354 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3783 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3785 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2294 (robot_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2297 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2300 (robot_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2301 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2302 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2303 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2304 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2306 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2308 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2309 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2311 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2312 (imu_filter_madg) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2315 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2317 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2319 (robot_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2322 (robot_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2331 (apply_calib) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2342 (scan_to_scan_fi) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2344 (ekf_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2419 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2436 (ekf_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2437 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2441 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2447 (ekf_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2451 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2452 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2454 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2456 (ekf_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2461 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2464 (scan_to_scan_fi) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2465 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2466 (scan_to_scan_fi) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2467 (sclidar) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2471 (scan_to_scan_fi) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2472 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2474 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2476 (static_transfor) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2477 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2478 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2480 (static_transfor) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2481 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2482 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2483 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2517 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2532 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2583 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2585 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2587 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2628 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2630 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2631 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2639 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2640 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2642 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2643 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2683 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2698 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2699 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2701 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2706 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2707 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2709 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2718 (startup_check) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2726 (yolo_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2727 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2729 (yolo_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2730 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2731 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2732 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2734 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2735 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2738 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2739 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2740 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2741 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2742 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2743 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2745 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2748 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2749 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2750 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2751 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2753 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2754 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2755 (init_pose) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2760 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2769 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2775 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2778 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2785 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2805 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2807 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2813 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2815 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2828 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2832 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2834 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2836 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2856 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2863 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2864 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2865 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2868 (web_video_serve) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2878 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2879 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2881 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2883 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2884 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2896 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2898 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2899 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2913 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2914 (init_pose) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2916 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2917 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2918 (init_pose) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2925 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2927 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2929 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2931 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2934 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2935 (joint_state_pub) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2947 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2949 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2951 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2952 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2953 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2954 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2965 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2966 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2967 (depth_fitting) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2968 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2969 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2973 (odom_publisher) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2975 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2976 (odom_publisher) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2977 (odom_publisher) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 2979 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3029 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3035 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3036 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3037 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3038 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3041 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3042 (ros_robot_contr) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3046 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3050 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3051 (aurora930_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3119 (odom_publisher) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3148 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3342 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3343 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3346 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3351 (ros2) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3357 (ros2) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3373 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3374 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3376 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3377 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3394 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3397 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3402 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3403 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3405 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3537 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3538 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3539 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3540 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3541 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3580 (object_tracking) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3581 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3591 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3604 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3605 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3606 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3607 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3608 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3631 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3784 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3823 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3825 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3826 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3828 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3830 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3837 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3901 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3904 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3905 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3907 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3908 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3910 (joystick_contro) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3921 (servo_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3926 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3928 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3929 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3932 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3933 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3934 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3938 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3939 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3940 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3941 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3942 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3944 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3945 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3947 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3948 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3949 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3950 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3952 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3956 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3973 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3975 (line_following) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3977 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3979 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3980 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3994 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3995 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3996 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3997 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 3998 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4020 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4021 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4023 (self_driving) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4024 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4025 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4026 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4027 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4028 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4029 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4030 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4043 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4046 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4048 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4049 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4051 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4052 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4053 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4054 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4055 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4056 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4057 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4059 (lidar_controlle) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4060 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4106 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4107 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4110 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4112 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4113 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4114 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4115 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4116 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4117 (python3) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4118 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4154 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4158 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4159 (yolo_node) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4160 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4161 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4162 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4163 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4166 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4192 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4193 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4194 (n/a) with signal SIGKILL.
+1月 01 08:07:16 ubuntu-desktop systemd[1]: start_app_node.service: Killing process 4198 (n/a) with signal SIGKILL.
+### dmesg tail
+[四 1月  1 08:00:35 1970] zram: Added device: zram4
+[四 1月  1 08:00:35 1970] zram: Added device: zram5
+[四 1月  1 08:00:35 1970] zram0: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram0.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] zram1: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram1.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] zram2: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram2.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] zram3: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram3.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] zram4: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram4.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] zram5: detected capacity change from 0 to 1300456
+[四 1月  1 08:00:35 1970] Adding 650224k swap on /dev/zram5.  Priority:5 extents:1 across:650224k SS
+[四 1月  1 08:00:35 1970] overlayfs: idmapped layers are currently not supported
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 5 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 3 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 2 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 9 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 7 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 4 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 15 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 11 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 6 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] IPv6: ADDRCONF(NETDEV_CHANGE): usb0: link becomes ready
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 13 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 8 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] IPv6: ADDRCONF(NETDEV_CHANGE): usb1: link becomes ready
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: ep 13 disabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: ep 8 disabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 13 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 8 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:36 1970] l4tbr0: port 2(usb1) entered blocking state
+[四 1月  1 08:00:36 1970] l4tbr0: port 2(usb1) entered forwarding state
+[四 1月  1 08:00:36 1970] l4tbr0: port 1(usb0) entered blocking state
+[四 1月  1 08:00:36 1970] l4tbr0: port 1(usb0) entered forwarding state
+[四 1月  1 08:00:37 1970] nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for aarch64  540.4.0  Release Build  (buildbrain@mobile-u64-6336-d8000)  Tue Jan  7 17:35:14 PST 2025
+[四 1月  1 08:00:37 1970] [drm] [nvidia-drm] [GPU ID 0x00020000] Loading driver
+[四 1月  1 08:00:37 1970] NVRM rpcRmApiControl_dce: NVRM_RPC_DCE: Failed RM ctrl call cmd:0x731341 result 0xffff:
+[四 1月  1 08:00:37 1970] [drm] Initialized nvidia-drm 0.0.0 20160202 for 13800000.display on minor 1
+[四 1月  1 08:00:37 1970] nv_platform 13800000.display: [drm] Cannot find any crtc or sizes
+[四 1月  1 08:00:37 1970] IPv6: ADDRCONF(NETDEV_CHANGE): wlan0: link becomes ready
+[四 1月  1 08:00:37 1970] r8168: eth0: link up
+[四 1月  1 08:00:37 1970] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+[四 1月  1 08:00:37 1970] IPv6: ADDRCONF(NETDEV_CHANGE): l4tbr0: link becomes ready
+[四 1月  1 08:00:39 1970] loop14: detected capacity change from 0 to 8
+[四 1月  1 08:00:40 1970] audit: type=1326 audit(40.996:2): auid=4294967295 uid=0 gid=0 ses=4294967295 subj=kernel pid=2565 comm="cupsd" exe="/snap/cups/1208/sbin/cupsd" sig=0 arch=c00000b7 syscall=55 compat=0 ip=0xffff8796ce0c code=0x50000
+[四 1月  1 08:00:45 1970] rfkill: input handler disabled
+[四 1月  1 08:00:46 1970] audit: type=1326 audit(46.624:3): auid=4294967295 uid=0 gid=0 ses=4294967295 subj=kernel pid=2565 comm="cupsd" exe="/snap/cups/1208/sbin/cupsd" sig=0 arch=c00000b7 syscall=55 compat=0 ip=0xffff8796ce0c code=0x50000
+[四 1月  1 08:01:11 1970] audit: type=1326 audit(71.580:4): auid=4294967295 uid=0 gid=0 ses=4294967295 subj=kernel pid=2596 comm="cups-browsed" exe="/snap/cups/1208/sbin/cups-browsed" sig=0 arch=c00000b7 syscall=274 compat=0 ip=0xffffa8945b68 code=0x50000
+### dmesg usb
+[四 1月  1 08:00:34 1970] device usb0 entered promiscuous mode
+[四 1月  1 08:00:34 1970] l4tbr0: port 2(usb1) entered blocking state
+[四 1月  1 08:00:34 1970] l4tbr0: port 2(usb1) entered disabled state
+[四 1月  1 08:00:34 1970] device usb1 entered promiscuous mode
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 5 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 3 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 2 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 9 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 7 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 4 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 15 (type: intr, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 11 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 6 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] IPv6: ADDRCONF(NETDEV_CHANGE): usb0: link becomes ready
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 13 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 8 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:35 1970] IPv6: ADDRCONF(NETDEV_CHANGE): usb1: link becomes ready
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: ep 13 disabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: ep 8 disabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 13 (type: bulk, dir: in) enabled
+[四 1月  1 08:00:35 1970] tegra-xudc 3550000.usb: EP 8 (type: bulk, dir: out) enabled
+[四 1月  1 08:00:36 1970] l4tbr0: port 2(usb1) entered blocking state
+[四 1月  1 08:00:36 1970] l4tbr0: port 2(usb1) entered forwarding state
+[四 1月  1 08:00:36 1970] l4tbr0: port 1(usb0) entered blocking state
+[四 1月  1 08:00:36 1970] l4tbr0: port 1(usb0) entered forwarding state
+### servo check
+battery mV 12220
+imu alive True
+servo 1 {'id': 'servo not answering (status -1, raw 0112ff00)', 'pos': 'servo not answering (status -1, raw 0105ff0000)', 'mV': 'servo not answering (status -1, raw 0107ff0000)', 'temp': 'servo not answering (status -1, raw 0109ff00)', 'torque': 'servo not answering (status -1, raw 010dff00)', 'offset': 'servo not answering (status -1, raw 0122ff00)'}
+servo 2 {'id': 'servo not answering (status -1, raw 0212ff00)', 'pos': 'servo not answering (status -1, raw 0205ff0000)', 'mV': 'servo not answering (status -1, raw 0207ff0000)', 'temp': 'servo not answering (status -1, raw 0209ff00)', 'torque': 'servo not answering (status -1, raw 020dff00)', 'offset': 'servo not answering (status -1, raw 0222ff00)'}
+servo 3 {'id': 'servo not answering (status -1, raw 0312ff00)', 'pos': 'servo not answering (status -1, raw 0305ff0000)', 'mV': 'servo not answering (status -1, raw 0307ff0000)', 'temp': 'servo not answering (status -1, raw 0309ff00)', 'torque': 'servo not answering (status -1, raw 030dff00)', 'offset': 'servo not answering (status -1, raw 0322ff00)'}
+servo 4 {'id': 'servo not answering (status -1, raw 0412ff00)', 'pos': 'servo not answering (status -1, raw 0405ff0000)', 'mV': 'servo not answering (status -1, raw 0407ff0000)', 'temp': 'servo not answering (status -1, raw 0409ff00)', 'torque': 'servo not answering (status -1, raw 040dff00)', 'offset': 'servo not answering (status -1, raw 0422ff00)'}
+servo 5 {'id': 'servo not answering (status -1, raw 0512ff00)', 'pos': 'servo not answering (status -1, raw 0505ff0000)', 'mV': 'servo not answering (status -1, raw 0507ff0000)', 'temp': 'servo not answering (status -1, raw 0509ff00)', 'torque': 'servo not answering (status -1, raw 050dff00)', 'offset': 'servo not answering (status -1, raw 0522ff00)'}
+servo 10 {'id': 'servo not answering (status -1, raw 0a12ff00)', 'pos': 'servo not answering (status -1, raw 0a05ff0000)', 'mV': 'servo not answering (status -1, raw 0a07ff0000)', 'temp': 'servo not answering (status -1, raw 0a09ff00)', 'torque': 'servo not answering (status -1, raw 0a0dff00)', 'offset': 'servo not answering (status -1, raw 0a22ff00)'}
+retry ids {1: ['servo not answering (status -1, raw 0112ff00)', 'servo not answering (status -1, raw 0112ff00)', 'servo not answering (status -1, raw 0112ff00)'], 2: ['servo not answering (status -1, raw 0212ff00)', 'servo not answering (status -1, raw 0212ff00)', 'servo not answering (status -1, raw 0212ff00)'], 3: ['servo not answering (status -1, raw 0312ff00)', 'servo not answering (status -1, raw 0312ff00)', 'servo not answering (status -1, raw 0312ff00)'], 4: ['servo not answering (status -1, raw 0412ff00)', 'servo not answering (status -1, raw 0412ff00)', 'servo not answering (status -1, raw 0412ff00)'], 5: ['servo not answering (status -1, raw 0512ff00)', 'servo not answering (status -1, raw 0512ff00)', 'servo not answering (status -1, raw 0512ff00)'], 10: ['servo not answering (status -1, raw 0a12ff00)', 'servo not answering (status -1, raw 0a12ff00)', 'servo not answering (status -1, raw 0a12ff00)']}
+broadcast id servo not answering (status -1, raw fe12ff00)
+hx scan raw ff4000

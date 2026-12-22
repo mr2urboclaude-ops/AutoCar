@@ -1,0 +1,16 @@
+# explore_lite (m-explore-ros2): pick the nearest/biggest unexplored edge ("frontier")
+# of the SLAM map and send it to Nav2 as a goal, until nothing is left.
+explore_node:
+  ros__parameters:
+    robot_base_frame: base_footprint
+    costmap_topic: map
+    costmap_updates_topic: map_updates
+    visualize: true            # publishes explore/frontiers markers (see in RViz/Lichtblick)
+    planner_frequency: 0.2     # re-plan every 5 s
+    progress_timeout: 30.0     # give up on a frontier if no progress for 30 s
+    potential_scale: 3.0
+    orientation_scale: 0.0
+    gain_scale: 1.0
+    transform_tolerance: 0.5
+    min_frontier_size: 0.75    # ignore gaps smaller than 0.75 m
+    return_to_init: true       # drive back to the start when exploration is done

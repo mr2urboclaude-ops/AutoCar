@@ -9,12 +9,19 @@ Control it with services (std_srvs/Trigger):
   ros2 service call /patrol/stop  std_srvs/srv/Trigger   # cancel the current trip, keep the stops
   ros2 service call /patrol/clear std_srvs/srv/Trigger   # stop and forget all stops
 
+Security-patrol photos (photos:=true, the default): at each stop the robot waits
+settle_time seconds, then saves the latest camera frame as a JPEG in
+~/patrol_photos/<start time>/lapL_stopN_HHMMSS.jpg. Copy them to the laptop with
+scripts/get_patrol_photos.sh.
+
 How it works (the lesson): Nav2 exposes an *action* called navigate_to_pose.
 An action is a long-running request: you send a goal, get feedback while it runs,
 and finally a result (succeeded / aborted / canceled). We send one stop at a
 time and, when a result comes back, send the next.
 """
 import math
+import os
+import time
 
 import rclpy
 from action_msgs.msg import GoalStatus
@@ -22,6 +29,8 @@ from geometry_msgs.msg import PointStamped, PoseStamped
 from nav2_msgs.action import NavigateToPose
 from rclpy.action import ActionClient
 from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
+from sensor_msgs.msg import Image
 from std_srvs.srv import Trigger
 from visualization_msgs.msg import Marker, MarkerArray
 
@@ -35,6 +44,14 @@ class Patrol(Node):
         self.lap = 0
         self.running = False
         self.goal_handle = None
+        self.photos = self.declare_parameter('photos', True).value
+        self.settle_time = self.declare_parameter('settle_time', 1.5).value
+        self.image_topic = self.declare_parameter('image_topic', '/depth_cam/rgb0/image_raw').value
+        self.photo_dir = None
+        self.latest_image = None
+        self.settle_timer = None
+        if self.photos:
+            self.create_subscription(Image, self.image_topic, self.on_image, qos_profile_sensor_data)
 
         self.nav = ActionClient(self, NavigateToPose, 'navigate_to_pose')
         self.create_subscription(PointStamped, 'clicked_point', self.on_click, 10)
@@ -43,6 +60,33 @@ class Patrol(Node):
         self.create_service(Trigger, 'patrol/stop', self.on_stop)
         self.create_service(Trigger, 'patrol/clear', self.on_clear)
         self.get_logger().info('Ready: click spots with "Publish Point" in RViz.')
+
+    # ---------- camera ----------
+    def on_image(self, msg):
+        self.latest_image = msg
+
+    def take_photo(self):
+        """Save the newest camera frame. Returns the file path, or None."""
+        msg = self.latest_image
+        if msg is None or time.time() - (msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9) > 3.0:
+            self.get_logger().warn(f'No fresh camera image on {self.image_topic}; no photo.')
+            return None
+        try:
+            import cv2
+            import numpy as np
+            img = np.frombuffer(msg.data, dtype=np.uint8).reshape(msg.height, msg.step)
+            img = img[:, :msg.width * 3].reshape(msg.height, msg.width, 3)
+            if msg.encoding == 'rgb8':
+                img = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
+            elif msg.encoding != 'bgr8':
+                self.get_logger().warn(f'Unsupported image encoding {msg.encoding}; no photo.')
+                return None
+            path = os.path.join(self.photo_dir, f'lap{self.lap + 1}_stop{self.index + 1}_{time.strftime("%H%M%S")}.jpg')
+            cv2.imwrite(path, img, [cv2.IMWRITE_JPEG_QUALITY, 90])
+            return path
+        except Exception as e:      # a camera problem must never stop the patrol
+            self.get_logger().error(f'Photo failed: {e}')
+            return None
 
     # ---------- clicks & markers ----------
     def on_click(self, msg):
@@ -90,6 +134,9 @@ class Patrol(Node):
             res.success, res.message = False, 'Nav2 is not running (navigate_to_pose not found).'
         else:
             self.running, self.index, self.lap = True, 0, 0
+            if self.photos:
+                self.photo_dir = os.path.expanduser(time.strftime('~/patrol_photos/%Y-%m-%d_%H%M%S'))
+                os.makedirs(self.photo_dir, exist_ok=True)
             self.send_next()
             res.success, res.message = True, f'Patrolling {len(self.stops)} stops.'
         return res
@@ -108,6 +155,9 @@ class Patrol(Node):
 
     def halt(self):
         self.running = False
+        if self.settle_timer is not None:
+            self.settle_timer.cancel()
+            self.settle_timer = None
         if self.goal_handle is not None:
             self.goal_handle.cancel_goal_async()   # Nav2 stops the wheels on cancel
             self.goal_handle = None
@@ -148,9 +198,27 @@ class Patrol(Node):
             return
         if status == GoalStatus.STATUS_SUCCEEDED:
             self.get_logger().info(f'Reached stop {self.index + 1}.')
+            if self.photos:
+                # let the robot stop rocking before the snapshot
+                self.settle_timer = self.create_timer(self.settle_time, self.after_settle)
+                return
         else:
             # skip a stop it can't reach instead of giving up on the whole patrol
             self.get_logger().warn(f'Could not reach stop {self.index + 1} (status {status}); skipping it.')
+        self.advance()
+
+    def after_settle(self):
+        self.settle_timer.cancel()
+        self.destroy_timer(self.settle_timer)
+        self.settle_timer = None
+        if not self.running:
+            return
+        path = self.take_photo()
+        if path:
+            self.get_logger().info(f'Photo saved: {path}')
+        self.advance()
+
+    def advance(self):
         self.index += 1
         if self.index >= len(self.stops):
             self.index = 0

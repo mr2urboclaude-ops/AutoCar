@@ -6,3 +6,6 @@ install/
 log/
 __pycache__/
 *.pyc
+
+# Patrol photos of the home stay on this laptop only
+patrol_photos/

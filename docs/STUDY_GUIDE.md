@@ -40,3 +40,18 @@ Official manual: https://wiki.hiwonder.com/projects/rosorin-pro/en/latest/
 
 ## 7. Voice, large models, OpenClaw (manual ch. 10, 12, 13)
 - `large_models/`, `large_models_examples/` (LLM/VLM control; needs API keys), `openclaw_controller/`, and `vendor/OpenClaw/` (skills + agent prompts).
+
+## Mapping, navigation & patrol (verified 2026-12-22)
+
+All run on the robot after `sudo systemctl stop start_app_node.service`. Helpers live in `~/my_tools` (copied by `scripts/deploy.sh`).
+Emergency stop: `bash ~/my_tools/stopall.sh keep` (stop driving, keep programs) or `bash ~/my_tools/stopall.sh` (stop everything).
+
+1. **Explore & map:** `ros2 launch my_rosorin explore.launch.py` (source `~/third_party/explore_ws/install/setup.zsh` first). Save with `bash ~/my_tools/savemap.sh <name>`. Settings that stopped wall bumps: no reversing, no recovery moves, 0.18 m/s, 0.5 rad/s turning, real footprint, wider inflation.
+2. **Navigate on a map:** `ros2 launch my_rosorin navigate.launch.py map:=home_map_2026-12-22`. AMCL starts at (0,0) = where the map was started; otherwise use RViz "2D Pose Estimate".
+3. **RViz (shows in NoMachine):** `DISPLAY=:0 XAUTHORITY=/run/user/1000/gdm/Xauthority rviz2 -d ~/my_tools/navigate.rviz` (Hiwonder's layout looked for `/robot_1/scan`; ours shows the LiDAR as yellow dots, top-down view).
+   - Yellow dots on black walls = robot knows where it is. Green line = planned route, blue = next moves, red/purple bands = keep-out zone around walls, cyan square = live local view.
+   - 2D Pose Estimate = "you are here"; Nav2 Goal = "go there".
+4. **Patrol:** `ros2 run my_rosorin patrol` → click stops with RViz "Publish Point" (numbered dots appear) → `ros2 service call /patrol/start std_srvs/srv/Trigger` (also `/patrol/stop`, `/patrol/clear`; `-p loops:=0` = forever). Tested: 4 stops, all reached.
+5. **Movement test:** `ros2 run my_rosorin move_test --ros-args -p mode:=linear|angular` with `base.launch.py` running. Result: 1 m ≈ 100 cm, 360° ≈ 363° → no calibration needed.
+
+Battery (3S): 12.6 V full, ~11 V half, charge at 10.5 V.

@@ -24,7 +24,8 @@ A learning workspace for the **Hiwonder ROSOrin Pro** (ROS 2 Humble mobile robot
 - Hotspot `HW…` / `hiwonder`, IP `192.168.149.1`. SSH user/password `ubuntu`/`ubuntu` for Orin Nano/NX (`hiwonder` on Jetson Nano where ROS runs in Docker; `pi` on Pi 5).
 - Robot shell is **zsh**; `~/.zshrc` sets the env vars that vendor launch files read via `os.environ[...]` (they crash if unset): `MACHINE_TYPE` (`ROSOrin_Mecanum`, `ROSOrin_Acker`, `ROSOrin_Tank[_Pro]`), `need_compile` (`True` → use `get_package_share_directory`, else hardcoded `/home/ubuntu/ros2_ws/src/...` paths), `LIDAR_TYPE`, `DEPTH_CAMERA_TYPE`, `ASR_LANGUAGE`, `HOST`, `MASTER`.
 - Auto-start: `start_app_node.service` runs `ros2 launch bringup bringup.launch.py`. Stop it before running your own nodes, since it owns the serial port and publishes cmd_vel: `sudo systemctl stop start_app_node.service`.
-- Deploy & build: `scripts/deploy.sh [user@host]` (rsync + `colcon build --symlink-install --packages-select my_rosorin` on the robot).
+- Deploy & build: `scripts/deploy.sh [user@host]` (default the Wi-Fi IP) (rsync + `colcon build --symlink-install --packages-select my_rosorin` on the robot).
+- Mapping/navigation/patrol commands and RViz usage: `docs/STUDY_GUIDE.md` (section "Mapping, navigation & patrol"). Robot helpers (`stopall.sh`, `savemap.sh`, `st.py`, `navigate.rviz`) live in `scripts/robot/` and are synced to `~/my_tools` on the robot.
 - On the robot: `ros2 launch my_rosorin base.launch.py` (controller + LiDAR), then `ros2 run my_rosorin <hello_robot|drive_square|lidar_avoid|arm_wave>`.
 - Locally you can only syntax-check: `python3 -m py_compile my_ws/src/my_rosorin/my_rosorin/*.py`.
 

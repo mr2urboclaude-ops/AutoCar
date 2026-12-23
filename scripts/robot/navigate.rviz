@@ -62,7 +62,7 @@ Visualization Manager:
     Axis: Z
     Channel Name: intensity
     Class: rviz_default_plugins/LaserScan
-    Color: 255; 0; 0
+    Color: 255; 255; 0
     Color Transformer: FlatColor
     Decay Time: 0
     Enabled: true
@@ -74,8 +74,8 @@ Visualization Manager:
     Name: LaserScan
     Position Transformer: XYZ
     Selectable: true
-    Size (Pixels): 3
-    Size (m): 0.05
+    Size (Pixels): 6
+    Size (m): 0.08
     Style: Flat Squares
     Topic:
       Depth: 5
@@ -393,26 +393,18 @@ Visualization Manager:
   Value: true
   Views:
     Current:
-      Class: rviz_default_plugins/Orbit
-      Distance: 5.128409385681152
-      Enable Stereo Rendering:
-        Stereo Eye Separation: 0.05999999865889549
-        Stereo Focal Distance: 1
-        Swap Stereo Eyes: false
-        Value: false
-      Focal Point:
-        X: -0.28386080265045166
-        Y: 0.17841118574142456
-        Z: -0.05822973698377609
-      Focal Shape Fixed Size: true
-      Focal Shape Size: 0.05000000074505806
-      Invert Z Axis: false
+      Class: rviz_default_plugins/TopDownOrtho
       Name: Current View
-      Near Clip Distance: 0.009999999776482582
-      Pitch: 1.314796805381775
-      Target Frame: <Fixed Frame>
-      Value: Orbit (rviz)
-      Yaw: 3.050407886505127
+      Near Clip Distance: 0.01
+      Scale: 60.0
+      Target Frame: base_footprint
+      Value: TopDownOrtho (rviz_default_plugins)
+      X: 0.0
+      Y: 0.0
+      Angle: 0.0
+      Invert Z Axis: false
+      Enable Stereo Rendering:
+        Value: false
     Saved: null
 Window Geometry:
   Displays:

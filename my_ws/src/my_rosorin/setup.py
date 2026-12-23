@@ -23,6 +23,7 @@ setup(
             'arm_wave = my_rosorin.arm_wave:main',
             'cmd_vel_watchdog = my_rosorin.cmd_vel_watchdog:main',
             'move_test = my_rosorin.move_test:main',
+            'patrol = my_rosorin.patrol:main',
         ],
     },
 )

@@ -14,6 +14,10 @@ settle_time seconds, then saves the latest camera frame as a JPEG in
 ~/patrol_photos/<start time>/lapL_stopN_HHMMSS.jpg. Copy them to the laptop with
 scripts/get_patrol_photos.sh.
 
+Object finder + voice (detect:=true, speak:=true, the defaults when photos are on):
+after each photo, YOLO finds objects and the robot says e.g. "Stop two: I see a
+person and a couch." A labelled copy is saved as <photo>_objects.jpg.
+
 How it works (the lesson): Nav2 exposes an *action* called navigate_to_pose.
 An action is a long-running request: you send a goal, get feedback while it runs,
 and finally a result (succeeded / aborted / canceled). We send one stop at a
@@ -50,8 +54,18 @@ class Patrol(Node):
         self.photo_dir = None
         self.latest_image = None
         self.settle_timer = None
+        self.detector = self.speaker = None
         if self.photos:
             self.create_subscription(Image, self.image_topic, self.on_image, qos_profile_sensor_data)
+            # load the AI models now (takes a few seconds) so stops aren't delayed later
+            try:
+                from my_rosorin.vision_voice import Detector, Speaker
+                if self.declare_parameter('detect', True).value:
+                    self.detector = Detector()
+                if self.declare_parameter('speak', True).value:
+                    self.speaker = Speaker()
+            except Exception as e:      # patrol still works without them
+                self.get_logger().error(f'Object finder / voice unavailable: {e}')
 
         self.nav = ActionClient(self, NavigateToPose, 'navigate_to_pose')
         self.create_subscription(PointStamped, 'clicked_point', self.on_click, 10)
@@ -216,7 +230,26 @@ class Patrol(Node):
         path = self.take_photo()
         if path:
             self.get_logger().info(f'Photo saved: {path}')
+            self.report(path)
         self.advance()
+
+    def report(self, path):
+        """Find objects in the photo and say them (speech plays while it drives on)."""
+        if self.detector is None and self.speaker is None:
+            return
+        sentence = f'Stop {self.index + 1}.'
+        try:
+            if self.detector is not None:
+                import cv2
+                from my_rosorin.vision_voice import describe
+                found, annotated = self.detector.detect(cv2.imread(path))
+                cv2.imwrite(path[:-4] + '_objects.jpg', annotated)
+                sentence = f'Stop {self.index + 1}: I see {describe(found)}.'
+                self.get_logger().info(sentence + '  [' + ', '.join(f'{n} {c:.0%}' for n, c, _ in found) + ']')
+            if self.speaker is not None:
+                self.speaker.say(sentence, wait=False)
+        except Exception as e:
+            self.get_logger().error(f'Object finder / voice failed: {e}')
 
     def advance(self):
         self.index += 1

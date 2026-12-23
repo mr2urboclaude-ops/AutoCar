@@ -24,6 +24,7 @@ setup(
             'cmd_vel_watchdog = my_rosorin.cmd_vel_watchdog:main',
             'move_test = my_rosorin.move_test:main',
             'patrol = my_rosorin.patrol:main',
+            'find_objects = my_rosorin.find_objects:main',
         ],
     },
 )

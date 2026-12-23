@@ -73,7 +73,13 @@ class Patrol(Node):
         self.create_service(Trigger, 'patrol/start', self.on_start)
         self.create_service(Trigger, 'patrol/stop', self.on_stop)
         self.create_service(Trigger, 'patrol/clear', self.on_clear)
+        # erase dots left in RViz by an earlier run (after RViz has had time to connect)
+        self.clear_timer = self.create_timer(2.0, self.clear_old_markers)
         self.get_logger().info('Ready: click spots with "Publish Point" in RViz.')
+
+    def clear_old_markers(self):
+        self.clear_timer.cancel()
+        self.draw()
 
     # ---------- camera ----------
     def on_image(self, msg):

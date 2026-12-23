@@ -52,6 +52,8 @@ Emergency stop: `bash ~/my_tools/stopall.sh keep` (stop driving, keep programs) 
    - Yellow dots on black walls = robot knows where it is. Green line = planned route, blue = next moves, red/purple bands = keep-out zone around walls, cyan square = live local view.
    - 2D Pose Estimate = "you are here"; Nav2 Goal = "go there".
 4. **Patrol:** `ros2 run my_rosorin patrol` → click stops with RViz "Publish Point" (numbered dots appear) → `ros2 service call /patrol/start std_srvs/srv/Trigger` (also `/patrol/stop`, `/patrol/clear`; `-p loops:=0` = forever). Tested: 4 stops, all reached.
-5. **Movement test:** `ros2 run my_rosorin move_test --ros-args -p mode:=linear|angular` with `base.launch.py` running. Result: 1 m ≈ 100 cm, 360° ≈ 363° → no calibration needed.
+5. **Security patrol photos:** the patrol saves a camera photo at each stop to `~/patrol_photos/<start time>/` on the robot (`-p photos:=false` to turn off). Copy them to the laptop with `scripts/get_patrol_photos.sh` → `patrol_photos/` (git-ignored). RViz layout now has a Camera panel.
+6. **Find the robot on the map (auto-localize):** `python3 ~/my_tools/auto_localize.py home_map_2026-12-22 --publish` matches the live LiDAR to the map (about 6 s, moves nothing) and sets AMCL's pose. Tested: 2 cm average match.
+7. **Movement test:** `ros2 run my_rosorin move_test --ros-args -p mode:=linear|angular` with `base.launch.py` running. Result: 1 m ≈ 100 cm, 360° ≈ 363° → no calibration needed.
 
 Battery (3S): 12.6 V full, ~11 V half, charge at 10.5 V.

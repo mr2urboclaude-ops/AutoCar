@@ -53,6 +53,10 @@ Emergency stop: `bash ~/my_tools/stopall.sh keep` (stop driving, keep programs) 
    - 2D Pose Estimate = "you are here"; Nav2 Goal = "go there".
 4. **Patrol:** `ros2 run my_rosorin patrol` → click stops with RViz "Publish Point" (numbered dots appear) → `ros2 service call /patrol/start std_srvs/srv/Trigger` (also `/patrol/stop`, `/patrol/clear`; `-p loops:=0` = forever). Tested: 4 stops, all reached.
 5. **Security patrol photos:** the patrol saves a camera photo at each stop to `~/patrol_photos/<start time>/` on the robot (`-p photos:=false` to turn off). Copy them to the laptop with `scripts/get_patrol_photos.sh` → `patrol_photos/` (git-ignored). RViz layout now has a Camera panel.
+   - Patrol stop controls: `/patrol/clear` (forget all stops), `/patrol/undo` (remove the last, misclicked stop). Old RViz dots are erased when patrol starts.
+   - **Object finder + voice (verified 2026-12-24):** at each stop the photo is run through YOLO26 nano (`~/third_party/yolo/yolo26/yolo26n.pt`, GPU) and the robot says e.g. "Stop two: I see a dog." with the offline sherpa-onnx `vits-ljs` English voice on the USB speaker (`paplay`, needs `XDG_RUNTIME_DIR=/run/user/1000` when started over SSH). A labelled copy is saved as `<photo>_objects.jpg`. Turn off with `-p detect:=false` / `-p speak:=false`. Code: `my_rosorin/vision_voice.py`.
+   - Re-check saved photos: `ros2 run my_rosorin find_objects [folder] [--quiet]` (default: newest patrol run).
+   - The voice lexicon has no digits, so `vision_voice.speakable()` spells numbers out. Nano model limits seen: a far-away black dog was called a cat; a close-up couch side was called a bed (45%). Ideas: `yolo26s.pt`, keep one label per overlapping box, raise confidence to 0.5.
 6. **Find the robot on the map (auto-localize):** `python3 ~/my_tools/auto_localize.py home_map_2026-12-22 --publish` matches the live LiDAR to the map (about 6 s, moves nothing) and sets AMCL's pose. Tested: 2 cm average match.
 7. **Movement test:** `ros2 run my_rosorin move_test --ros-args -p mode:=linear|angular` with `base.launch.py` running. Result: 1 m ≈ 100 cm, 360° ≈ 363° → no calibration needed.
 

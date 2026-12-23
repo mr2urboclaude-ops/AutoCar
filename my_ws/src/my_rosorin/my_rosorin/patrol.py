@@ -8,6 +8,7 @@ Control it with services (std_srvs/Trigger):
   ros2 service call /patrol/start std_srvs/srv/Trigger   # visit the stops
   ros2 service call /patrol/stop  std_srvs/srv/Trigger   # cancel the current trip, keep the stops
   ros2 service call /patrol/clear std_srvs/srv/Trigger   # stop and forget all stops
+  ros2 service call /patrol/undo  std_srvs/srv/Trigger   # remove the last stop (a misclick)
 
 Security-patrol photos (photos:=true, the default): at each stop the robot waits
 settle_time seconds, then saves the latest camera frame as a JPEG in
@@ -73,6 +74,7 @@ class Patrol(Node):
         self.create_service(Trigger, 'patrol/start', self.on_start)
         self.create_service(Trigger, 'patrol/stop', self.on_stop)
         self.create_service(Trigger, 'patrol/clear', self.on_clear)
+        self.create_service(Trigger, 'patrol/undo', self.on_undo)
         # erase dots left in RViz by an earlier run (after RViz has had time to connect)
         self.clear_timer = self.create_timer(2.0, self.clear_old_markers)
         self.get_logger().info('Ready: click spots with "Publish Point" in RViz.')
@@ -171,6 +173,17 @@ class Patrol(Node):
         self.stops = []
         self.draw()
         res.success, res.message = True, 'Stopped and cleared all stops.'
+        return res
+
+    def on_undo(self, _req, res):
+        if self.running:
+            res.success, res.message = False, 'Stop the patrol before removing stops.'
+        elif not self.stops:
+            res.success, res.message = False, 'No stops to remove.'
+        else:
+            x, y = self.stops.pop()
+            self.draw()
+            res.success, res.message = True, f'Removed stop {len(self.stops) + 1} at x={x:.2f} y={y:.2f}.'
         return res
 
     def halt(self):

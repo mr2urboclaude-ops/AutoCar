@@ -48,6 +48,8 @@ Emergency stop: `bash ~/my_tools/stopall.sh keep` (stop driving, keep programs) 
 
 1. **Explore & map:** `ros2 launch my_rosorin explore.launch.py` (source `~/third_party/explore_ws/install/setup.zsh` first). Save with `bash ~/my_tools/savemap.sh <name>`. Settings that stopped wall bumps: no reversing, no recovery moves, 0.18 m/s, 0.5 rad/s turning, real footprint, wider inflation.
 2. **Navigate on a map:** `ros2 launch my_rosorin navigate.launch.py map:=home_map_2026-12-22`. AMCL starts at (0,0) = where the map was started; otherwise use RViz "2D Pose Estimate".
+   - Saved maps: `home_map_2026-12-22` (house), `garage_map_2026-12-29_b` (garage, 36 m², best coverage), `garage_map_2026-12-29` (garage, sharper but smaller).
+   - Don't pick the robot up during mapping: it can't feel being carried, so the map smears. Restart mapping from the new spot instead. If exploring stops early in a cluttered corner ("All frontiers traversed"), clear a ~45 cm gap or restart from a more open spot.
 3. **RViz (shows in NoMachine):** `DISPLAY=:0 XAUTHORITY=/run/user/1000/gdm/Xauthority rviz2 -d ~/my_tools/navigate.rviz` (Hiwonder's layout looked for `/robot_1/scan`; ours shows the LiDAR as yellow dots, top-down view).
    - Yellow dots on black walls = robot knows where it is. Green line = planned route, blue = next moves, red/purple bands = keep-out zone around walls, cyan square = live local view.
    - 2D Pose Estimate = "you are here"; Nav2 Goal = "go there".

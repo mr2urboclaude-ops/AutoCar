@@ -82,7 +82,9 @@ def search(points, res, origin, free, dist, cells, yaws):
 
 
 def main():
-    name = sys.argv[1] if len(sys.argv) > 1 else 'home_map_2026-12-22'
+    names = [a for a in sys.argv[1:] if not a.startswith('-')]
+    name = names[0] if names else 'home_map_2026-12-22'
+    print(f'matching against map: {name}')
     res, origin, free, dist = load_map(name)
     node, pts = grab_points()
     rng = np.random.default_rng(0)
